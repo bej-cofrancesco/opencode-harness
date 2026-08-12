@@ -2,4 +2,4 @@
 description: Stop current OpenCode speech
 ---
 
-Call the tts tool with action "stop". Reply with one short line confirming speech stopped. Do not change any code.
+Speech was stopped. Confirm in one short line. Do not change any code.
